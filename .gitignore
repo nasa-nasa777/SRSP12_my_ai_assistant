@@ -1,0 +1,8 @@
+# Секреты и локальные файлы — не загружать на GitHub
+.env
+**/.env
+node_modules/
+setup_log.txt
+check_log.txt
+backend/data/
+backend/logs/
